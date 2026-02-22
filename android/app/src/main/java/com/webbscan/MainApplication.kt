@@ -1,4 +1,4 @@
-package com.apogee
+package com.webbscan
 
 import android.app.Application
 import com.facebook.react.PackageList

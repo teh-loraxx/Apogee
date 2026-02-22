@@ -77,13 +77,16 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.apogee"
+    namespace "com.webbscan"
     defaultConfig {
-        applicationId "com.apogee"
+        applicationId "com.webbscan"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
+        manifestPlaceholders = [
+          appAuthRedirectScheme: "com.webbscan"
+        ]
     }
     signingConfigs {
         debug {
