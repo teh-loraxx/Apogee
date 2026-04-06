@@ -1,4 +1,4 @@
-package com.webbscan
+package com.rockety
 
 import android.app.Application
 import com.facebook.react.PackageList

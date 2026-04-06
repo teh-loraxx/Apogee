@@ -77,15 +77,15 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.webbscan"
+    namespace "com.rockety"
     defaultConfig {
-        applicationId "com.webbscan"
+        applicationId "com.rockety"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
         manifestPlaceholders = [
-          appAuthRedirectScheme: "com.webbscan"
+          appAuthRedirectScheme: "com.rockety"
         ]
     }
     signingConfigs {
