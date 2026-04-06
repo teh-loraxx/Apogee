@@ -73,3 +73,13 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Optional/Environment files
+.env
+.env.*
+
+# Rust / Cargo
+**/target/
+
+# Bundler local configs
+.bundle/
