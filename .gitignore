@@ -83,3 +83,6 @@ yarn-error.log
 
 # Bundler local configs
 .bundle/
+
+# VS Code settings
+.vscode/

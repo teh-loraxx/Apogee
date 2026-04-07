@@ -7,3 +7,8 @@ edition = "2024"
 crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
+cxx = "1.0"
+jni = "0.21"
+# opencv = { version = "0.94", default-features = false } # Requires local LLVM/Clang & OpenCV SDK to compile on host
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

@@ -108,6 +108,11 @@ android {
             proguardFiles getDefaultProguardFile("proguard-android.txt"), "proguard-rules.pro"
         }
     }
+    externalNativeBuild {
+        cmake {
+            path "src/main/jni/CMakeLists.txt"
+        }
+    }
 }
 
 dependencies {
@@ -120,3 +125,16 @@ dependencies {
         implementation jscFlavor
     }
 }
+
+task cargoBuild(type: Exec) {
+    workingDir '../../rust_engine'
+    commandLine 'cargo', 'build', '--release'
+}
+
+task copyRustLibs(type: Copy) {
+    dependsOn cargoBuild
+    from '../../rust_engine/target/release/librust_engine.so'
+    into 'src/main/jniLibs/arm64-v8a'
+}
+
+preBuild.dependsOn copyRustLibs
